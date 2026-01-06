@@ -1,3 +1,5 @@
+https://todoappeact.netlify.app/
+https://todo-app-react-five-jet.vercel.app/
 # تطبيق قائمة المهام (Todo App)
 
 هذا التطبيق هو قائمة مهام بسيطة مبنية باستخدام React و Vite، مع تصميم استجابي باستخدام Tailwind CSS. يتيح للمستخدم إضافة، تعديل، حذف، وإكمال المهام، مع حفظ البيانات في localStorage للحفاظ عليها عبر الجلسات.
